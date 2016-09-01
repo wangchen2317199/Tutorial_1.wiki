@@ -12,4 +12,4 @@ None.
 A repository used the basic function of GitHub. Include the ZenHub, Wiki page, board, iteration and so on.
 
 # Screen shot:
-https://goo.gl/photos/UCBf6kV7X4qic1TC9
+https://github.com/wangchen2317199/Tutorial_1/tree/master/Screenshot
